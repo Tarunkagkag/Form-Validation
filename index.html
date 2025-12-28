@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>3D Background Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 3D Canvas -->
+    <canvas id="bg"></canvas>
+
+    <!-- Form -->
+    <div class="form-container">
+      <h2>Create Account</h2>
+
+      <form id="form">
+        <input type="text" id="username" placeholder="Username" />
+        <small class="error" id="userError"></small>
+
+        <input type="text" id="email" placeholder="Email" />
+        <small class="error" id="emailError"></small>
+
+        <input type="password" id="password" placeholder="Password" />
+        <small class="error" id="passError"></small>
+
+        <button type="submit">Register</button>
+        <p class="success" id="success"></p>
+      </form>
+    </div>
+
+    <!-- Three.js -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
